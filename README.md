@@ -1,8 +1,8 @@
 
 # Ex.No.6 AI-Assisted Programming and Debugging
 
-## Date:
-## Register No.:
+## Date: 10.12.2026
+## Register No.: 212225230017
 
 ## Aim:
 To write and implement programs using AI tools and understand how AI helps in code generation, debugging, optimization, complexity analysis, and unit testing.
